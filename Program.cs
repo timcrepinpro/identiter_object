@@ -26,6 +26,20 @@ class Program
         Console.WriteLine(panier.Count);
         Console.WriteLine(p1.GetType());
 
+        List<Object> inventaire = new List<Object> { 
+            5,"coucou",
+            new Produit("c1castj", "bonjour", 50),
+            new Produit("c1castj", "bonjour", 50),
+            new ProduitPerissable("B05", "Lait", 15, 5)
+        };
+        foreach (object paire in inventaire)
+        {
+            Console.WriteLine(paire.GetType());
+            Console.WriteLine(paire.ToString());
+        }
+
+        
+
 
     }
 }
