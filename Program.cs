@@ -15,6 +15,12 @@ class Program
         Console.WriteLine(p1.Equals(p2));
         Console.WriteLine(p1.Equals(p3));
 
+        HashSet<Produit> panier = new HashSet<Produit>();
+        panier.Add(p1);
+        panier.Add(p2);
+        Console.WriteLine(panier.Count);
+
+
     }
 }
 
@@ -22,7 +28,7 @@ class Program
 
 
 /*
- ex2 
+ex2 
 question 3
 le test renvoirai False
 

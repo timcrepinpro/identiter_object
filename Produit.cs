@@ -29,4 +29,9 @@ class Produit {
     {
         return $"Code: {codeArticle}, Designation: {designation}, Prix: {prix}";
     }
+    public override int GetHashCode()
+    {
+        return codeArticle.GetHashCode(); 
+    }
+
 }
